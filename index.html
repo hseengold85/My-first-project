@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111111">
+<title>حسين الذهبي | بطاقات رقمية</title>
+<style>
+:root{--bg:#0d0d0f;--panel:#171719;--panel2:#202023;--gold:#d7ad58;--gold2:#f1d38e;--muted:#aaa;--line:#343438}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% -10%,#342714 0,transparent 34%),var(--bg);color:#f7f4ed;font-family:Tahoma,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{padding:22px 0;border-bottom:1px solid #ffffff15;background:#0d0d0ddd;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border:1px solid var(--gold);border-radius:14px;display:grid;place-items:center;color:var(--gold);font-weight:bold;font-size:22px}.brand b{display:block;color:var(--gold2);font-size:20px}.brand small{color:#aaa;letter-spacing:2px;font-size:10px}
+.pill{border:1px solid #6e572e;color:var(--gold2);padding:9px 14px;border-radius:999px;font-size:13px}
+.hero{padding:62px 0 42px;text-align:center}.eyebrow{color:var(--gold);font-size:13px;letter-spacing:1px}.hero h1{font-size:clamp(30px,6vw,54px);line-height:1.2;margin:14px 0}.hero h1 span{color:var(--gold2)}.hero p{color:#c4c0b8;max-width:620px;margin:0 auto 24px}.cta{display:inline-flex;background:linear-gradient(135deg,var(--gold2),#b88735);color:#17120a;padding:12px 22px;border-radius:12px;font-weight:bold}
+.section-title{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:28px 0 18px}.section-title h2{margin:0;font-size:24px}.section-title p{margin:0;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat( auto-fit,minmax(220px,1fr));gap:15px}.card{background:linear-gradient(145deg,#1b1b1e,#131315);border:1px solid var(--line);border-radius:18px;padding:18px;transition:.2s}.card:hover{transform:translateY(-3px);border-color:#80652f}.symbol{width:48px;height:48px;border-radius:14px;background:#302719;color:var(--gold2);display:grid;place-items:center;font-size:22px;font-weight:bold;margin-bottom:12px}.card h3{margin:0 0 5px;font-size:18px}.card p{margin:0 0 15px;color:#aaa;font-size:13px}.card button,.submit{border:0;background:var(--gold);color:#18130a;border-radius:10px;padding:10px 14px;font-weight:bold;cursor:pointer;width:100%;font-size:14px}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:18px 0 42px}.step{padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:14px}.step strong{color:var(--gold2);display:block;margin-bottom:5px}.step span{color:#bbb;font-size:13px}
+.order{margin:36px 0;background:linear-gradient(145deg,#1c1a16,#171719);border:1px solid #6d562d;border-radius:20px;padding:22px}.order h2{margin:0 0 6px}.order>p{color:#bbb;margin:0 0 18px;font-size:13px}.formgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}label{display:block;color:#ddd;font-size:13px;margin-bottom:6px}input,select,textarea{width:100%;background:#101012;color:#fff;border:1px solid #414147;border-radius:10px;padding:12px;font:inherit}input:focus,select:focus{outline:1px solid var(--gold)}.submit{margin-top:14px;padding:13px}
+.notice{font-size:12px;color:#aaa;margin-top:10px}.contact{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;background:#171719;border:1px solid var(--line);border-radius:16px;padding:18px;margin:30px 0}.contact b{color:var(--gold2)}footer{border-top:1px solid #ffffff15;padding:22px 0;color:#999;font-size:12px;text-align:center}
+@media(max-width:600px){.hero{padding:44px 0 28px}.nav .pill{font-size:11px;padding:8px 10px}.section-title{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+ <div class="brand"><div class="logo">هـ</div><div><b>حسين الذهبي</b><small>HUSSAIN GOLD</small></div></div>
+ <a class="pill" href="#order">اطلب كارتك الآن</a>
+</div></header>
+<main class="wrap">
+<section class="hero">
+ <div class="eyebrow">متجرك للبطاقات الرقمية</div>
+ <h1>بطاقاتك الرقمية<br><span>بسهولة وثقة</span></h1>
+ <p>اختار البطاقة والفئة المطلوبة، وأرسل طلبك مباشرة عبر واتساب. يتم تأكيد الدفع ثم إرسال كود البطاقة يدوياً.</p>
+ <a class="cta" href="#products">تصفح البطاقات</a>
+</section>
+<section id="products">
+ <div class="section-title"><h2>أقسام البطاقات</h2><p>اختر القسم واطلب عبر واتساب</p></div>
+ <div class="grid" id="productGrid"></div>
+</section>
+<section>
+ <div class="section-title"><h2>طريقة الطلب</h2><p>خطوات بسيطة وواضحة</p></div>
+ <div class="how">
+  <div class="step"><strong>01 — اختار</strong><span>حدد نوع البطاقة والفئة المطلوبة.</span></div>
+  <div class="step"><strong>02 — أرسل الطلب</strong><span>اضغط الطلب وسيتم فتح محادثة واتساب.</span></div>
+  <div class="step"><strong>03 — ادفع</strong><span>نتواصل معك لتأكيد المبلغ وطريقة الدفع المناسبة.</span></div>
+  <div class="step"><strong>04 — استلم</strong><span>بعد تأكيد وصول المبلغ نرسل كود البطاقة يدوياً.</span></div>
+ </div>
+</section>
+<section class="order" id="order">
+ <h2>اطلب بطاقتك</h2><p>املأ التفاصيل التالية وسيتم تجهيز رسالة الطلب على واتساب.</p>
+ <div class="formgrid">
+  <div><label for="product">نوع البطاقة</label><select id="product"></select></div>
+  <div><label for="denom">الفئة / القيمة المطلوبة</label><input id="denom" placeholder="مثال: 10$ أو 25$"></div>
+  <div><label for="qty">الكمية</label><input id="qty" type="number" min="1" value="1"></div>
+  <div><label for="customer">اسمك</label><input id="customer" placeholder="الاسم"></div>
+ </div>
+ <button class="submit" onclick="sendOrder()">إرسال الطلب عبر واتساب</button>
+ <div class="notice">الأسعار وطرق الدفع يتم تأكيدها معك عبر واتساب قبل إتمام الطلب. لا ترسل أي مبلغ قبل التأكد من تفاصيل الطلب.</div>
+</section>
+<div class="contact"><div><b>خدمة الطلبات عبر واتساب</b><br><span dir="ltr">+964 771 280 7155</span></div><a class="cta" href="https://wa.me/9647712807155" target="_blank" rel="noopener">تواصل معنا</a></div>
+</main>
+<footer><div class="wrap">© <span id="year"></span> حسين الذهبي — HUSSAIN GOLD. جميع الحقوق محفوظة.</div></footer>
+<script>
+const WHATSAPP_NUMBER = "9647712807155";
+// لتعديل أسماء الأقسام، عدّل هذه القائمة.
+const products = [
+ {name:"Apple Gift Card",icon:"",desc:"بطاقات أبل و App Store"},
+ {name:"Google Play",icon:"▶",desc:"بطاقات متجر Google Play"},
+ {name:"PlayStation",icon:"🎮",desc:"بطاقات شبكة PlayStation"},
+ {name:"Xbox",icon:"X",desc:"بطاقات Xbox"},
+ {name:"PUBG",icon:"PUBG",desc:"شدات وشحن PUBG"},
+ {name:"Netflix",icon:"N",desc:"بطاقات واشتراكات Netflix"},
+ {name:"Free Fire",icon:"🔥",desc:"جواهر وشحن Free Fire"}
+];
+const grid=document.getElementById("productGrid"), select=document.getElementById("product");
+products.forEach((p,i)=>{
+ const card=document.createElement("article");card.className="card";
+ card.innerHTML=`<div class="symbol">${p.icon}</div><h3>${p.name}</h3><p>${p.desc}</p><button type="button" onclick="chooseProduct(${i})">اطلب الآن</button>`;
+ grid.appendChild(card);
+ const opt=document.createElement("option");opt.value=p.name;opt.textContent=p.name;select.appendChild(opt);
+});
+function chooseProduct(i){select.selectedIndex=i;document.getElementById("denom").focus();document.getElementById("order").scrollIntoView({behavior:"smooth"});}
+function sendOrder(){
+ const product=select.value,denom=document.getElementById("denom").value.trim(),qty=document.getElementById("qty").value,customer=document.getElementById("customer").value.trim();
+ if(!denom){alert("يرجى كتابة الفئة أو القيمة المطلوبة.");return;}
+ if(!qty||Number(qty)<1){alert("يرجى إدخال كمية صحيحة.");return;}
+ const msg=`السلام عليكم، أريد طلب بطاقة من متجر حسين الذهبي:%0Aنوع البطاقة: ${encodeURIComponent(product)}%0Aالفئة: ${encodeURIComponent(denom)}%0Aالكمية: ${encodeURIComponent(qty)}%0Aالاسم: ${encodeURIComponent(customer||"غير محدد")}%0Aيرجى تزويدي بالسعر وطرق الدفع.`;
+ window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`,"_blank","noopener");
+}
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body></html>
